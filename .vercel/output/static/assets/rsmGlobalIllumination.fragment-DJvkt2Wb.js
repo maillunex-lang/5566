@@ -1,0 +1,1 @@
+export{zn as rsmGlobalIlluminationPixelShader}from"./createGame-BUYq3JrL.js";

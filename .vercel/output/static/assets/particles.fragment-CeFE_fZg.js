@@ -1,0 +1,1 @@
+export{O as particlesPixelShaderWGSL}from"./createGame-BUYq3JrL.js";

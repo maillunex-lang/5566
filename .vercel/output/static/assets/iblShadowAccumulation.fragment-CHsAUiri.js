@@ -1,0 +1,1 @@
+export{xr as iblShadowAccumulationPixelShader}from"./createGame-BUYq3JrL.js";

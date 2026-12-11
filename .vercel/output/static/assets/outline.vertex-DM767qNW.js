@@ -1,0 +1,1 @@
+export{Zn as outlineVertexShader}from"./createGame-BUYq3JrL.js";

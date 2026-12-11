@@ -1,0 +1,1 @@
+export{k as outlineVertexShaderWGSL}from"./createGame-BUYq3JrL.js";

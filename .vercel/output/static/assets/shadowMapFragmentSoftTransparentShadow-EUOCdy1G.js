@@ -1,0 +1,1 @@
+export{_n as shadowMapFragmentSoftTransparentShadowWGSL}from"./createGame-BUYq3JrL.js";

@@ -1,0 +1,1 @@
+export{xn as gaussianSplattingWGSL}from"./createGame-BUYq3JrL.js";

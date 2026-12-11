@@ -1,0 +1,1 @@
+export{rn as colorPixelShaderWGSL}from"./createGame-BUYq3JrL.js";

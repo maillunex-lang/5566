@@ -1,0 +1,1 @@
+export{X as iblVoxelGridPixelShaderWGSL}from"./createGame-BUYq3JrL.js";

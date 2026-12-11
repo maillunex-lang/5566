@@ -1,0 +1,1 @@
+export{Ot as geometryVertexShaderWGSL}from"./createGame-BUYq3JrL.js";

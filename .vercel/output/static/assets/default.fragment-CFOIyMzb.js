@@ -1,0 +1,1 @@
+export{li as defaultPixelShader}from"./createGame-BUYq3JrL.js";

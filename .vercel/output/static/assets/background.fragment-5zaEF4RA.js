@@ -1,0 +1,1 @@
+export{Ti as backgroundPixelShader}from"./createGame-BUYq3JrL.js";

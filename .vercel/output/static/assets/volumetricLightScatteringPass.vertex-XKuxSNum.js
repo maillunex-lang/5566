@@ -1,0 +1,1 @@
+export{n as volumetricLightScatteringPassVertexShaderWGSL}from"./createGame-BUYq3JrL.js";

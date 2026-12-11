@@ -1,0 +1,1 @@
+export{Ai as gaussianSplattingFragmentDeclaration}from"./createGame-BUYq3JrL.js";

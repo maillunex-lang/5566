@@ -1,0 +1,1 @@
+export{mn as backgroundVertexShaderWGSL}from"./createGame-BUYq3JrL.js";

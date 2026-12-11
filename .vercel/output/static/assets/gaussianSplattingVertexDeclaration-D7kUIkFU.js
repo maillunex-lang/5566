@@ -1,0 +1,1 @@
+export{ki as gaussianSplattingVertexDeclaration}from"./createGame-BUYq3JrL.js";

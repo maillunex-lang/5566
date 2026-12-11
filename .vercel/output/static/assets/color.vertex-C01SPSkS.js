@@ -1,0 +1,1 @@
+export{mi as colorVertexShader}from"./createGame-BUYq3JrL.js";

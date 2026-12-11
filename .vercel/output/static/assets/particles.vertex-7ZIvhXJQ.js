@@ -1,0 +1,1 @@
+export{D as particlesVertexShaderWGSL}from"./createGame-BUYq3JrL.js";

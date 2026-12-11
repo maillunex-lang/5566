@@ -1,0 +1,1 @@
+export{_r as iblVoxelGridVertexShader}from"./createGame-BUYq3JrL.js";

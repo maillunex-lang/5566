@@ -1,0 +1,1 @@
+export{Ur as geometryPixelShader}from"./createGame-BUYq3JrL.js";

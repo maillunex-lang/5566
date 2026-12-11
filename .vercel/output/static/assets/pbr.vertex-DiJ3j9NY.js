@@ -1,0 +1,1 @@
+export{Gn as pbrVertexShader}from"./createGame-BUYq3JrL.js";

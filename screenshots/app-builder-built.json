@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Чёрные Пески",
+      "hasCanvas": true,
+      "bodyTextLen": 552,
+      "bodyTextHash": "bce57fd5ca890c5ab944deafb606e865ccdec1fd5ed117b900eb61fdcfe0328b",
+      "bodyTextPrefix": "ХРОНИКИ РУБЕЖА Чёрные Пески Ночь у руин, где выбирают один путь ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Чёрные Пески",
+      "hasCanvas": true,
+      "bodyTextLen": 461,
+      "bodyTextHash": "230cdfc50e5bf2c2596c11fe4b8888900dd40c05e4d81f0214f6c04624602d53",
+      "bodyTextPrefix": "ХРОНИКИ РУБЕЖА Чёрные Пески Ночь у руин, где выбирают один путь ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}

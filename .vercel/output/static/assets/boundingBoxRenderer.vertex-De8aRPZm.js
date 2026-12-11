@@ -1,0 +1,1 @@
+export{vi as boundingBoxRendererVertexShader}from"./createGame-BUYq3JrL.js";

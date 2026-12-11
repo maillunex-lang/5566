@@ -1,0 +1,1 @@
+export{l as spritesVertexShaderWGSL}from"./createGame-BUYq3JrL.js";

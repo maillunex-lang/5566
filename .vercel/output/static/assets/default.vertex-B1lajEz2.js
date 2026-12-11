@@ -1,0 +1,1 @@
+export{Xt as defaultVertexShaderWGSL}from"./createGame-BUYq3JrL.js";

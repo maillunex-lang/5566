@@ -1,0 +1,1 @@
+export{yn as gaussianSplattingVertexDeclarationWGSL}from"./createGame-BUYq3JrL.js";

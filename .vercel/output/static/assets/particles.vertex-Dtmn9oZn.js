@@ -1,0 +1,1 @@
+export{Yn as particlesVertexShader}from"./createGame-BUYq3JrL.js";

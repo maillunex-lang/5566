@@ -1,0 +1,1 @@
+export{Jn as passPixelShader}from"./createGame-BUYq3JrL.js";

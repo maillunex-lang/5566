@@ -1,0 +1,1 @@
+export{Mi as OptimizeIndices}from"./createGame-BUYq3JrL.js";

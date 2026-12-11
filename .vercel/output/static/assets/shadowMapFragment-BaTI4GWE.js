@@ -1,0 +1,1 @@
+export{vn as shadowMapFragmentWGSL}from"./createGame-BUYq3JrL.js";

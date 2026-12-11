@@ -1,0 +1,1 @@
+export{nn as colorVertexShaderWGSL}from"./createGame-BUYq3JrL.js";

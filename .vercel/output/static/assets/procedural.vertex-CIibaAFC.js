@@ -1,0 +1,1 @@
+export{x as proceduralVertexShaderWGSL}from"./createGame-BUYq3JrL.js";

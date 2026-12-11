@@ -1,0 +1,1 @@
+export{Zt as defaultPixelShaderWGSL}from"./createGame-BUYq3JrL.js";

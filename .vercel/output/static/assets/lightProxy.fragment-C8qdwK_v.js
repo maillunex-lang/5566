@@ -1,0 +1,1 @@
+export{V as lightProxyPixelShaderWGSL}from"./createGame-BUYq3JrL.js";
